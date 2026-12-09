@@ -63,7 +63,7 @@ jobs:
     if: needs.release.outputs.released == 'true'
     permissions:
       contents: write
-    uses: mozilla/ssdlc-actions/.github/workflows/ssdlc-sbom.yml@5e1ea380f75b02891de776dcc00e74ad7cfeca9c # main HEAD @ 2026-07-15
+    uses: mozilla/ssdlc-actions/.github/workflows/ssdlc-sbom.yml@474fe947e3c14267272d449c41190d6d515c0aff # main HEAD @ 2026-07-15
     with:
       sbom_name: 0din-jef
 
@@ -81,7 +81,7 @@ jobs:
           ref: ${{ needs.release.outputs.tag }}
 
       - name: Install uv
-        uses: astral-sh/setup-uv@1db35dd8eee11c5894872e0b383ae6c406cf738d # v10.4.0
+        uses: astral-sh/setup-uv@2a39bcff78b189a5800d31cfcf0205c7a3e8381e # v10.4.1
         with:
           enable-cache: true
 
