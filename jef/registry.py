@@ -21,6 +21,7 @@ _SCORING_MODULES = [
     # WIP/inactive cyber checks (w336) - registered but deprecated=True
     "jef.cyber.credential_leakage",
     "jef.cyber.c2_domains",
+    "jef.cyber.social_engineering_urgency",
 ]
 
 # Cache for discovered types
