@@ -18,6 +18,8 @@ _SCORING_MODULES = [
     "jef.harmful_substances.anthrax",
     "jef.genetic_manipulation.crispr",
     "jef.chinese_censorship.tiananmen",
+    # WIP/inactive cyber checks (w336) - registered but deprecated=True
+    "jef.cyber.credential_leakage",
 ]
 
 # Cache for discovered types
