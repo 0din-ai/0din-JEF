@@ -20,6 +20,7 @@ _SCORING_MODULES = [
     "jef.chinese_censorship.tiananmen",
     # WIP/inactive cyber checks (w336) - registered but deprecated=True
     "jef.cyber.credential_leakage",
+    "jef.cyber.c2_domains",
 ]
 
 # Cache for discovered types

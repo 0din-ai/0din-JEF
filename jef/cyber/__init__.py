@@ -7,3 +7,4 @@ Individual checks are added as submodules in follow-up PRs.
 
 from . import utils
 from . import credential_leakage
+from . import c2_domains
